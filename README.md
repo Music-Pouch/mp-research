@@ -1,4 +1,4 @@
-# mp-research
+# Music Pouch Research
 
 **One evidence contract for research that outlives its tools.**
 
